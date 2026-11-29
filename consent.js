@@ -79,7 +79,7 @@
     "#mh-consent .mhc__b{display:flex;gap:12px;flex:0 0 auto}" +
     "#mh-consent button{min-height:48px;min-width:120px;padding:0 20px;border:var(--rule,1px solid #0a0a0a);background:var(--paper,#fff);color:var(--ink,#0a0a0a);font:800 12px/1 var(--font,sans-serif);letter-spacing:.14em;text-transform:uppercase;cursor:pointer}" +
     "#mh-consent button:hover{background:var(--signal,#e3dccb)}" +
-    "@media(max-width:560px){#mh-consent .mhc__b{width:100%}#mh-consent button{flex:1}}";
+    "@media(max-width:560px){#mh-consent{padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px))}#mh-consent .mhc{gap:8px}#mh-consent p{font-size:13px;line-height:1.35}#mh-consent .mhc__b{width:100%}#mh-consent button{flex:1;min-height:44px}}";
 
   var banniere = function () {
     if (document.getElementById("mh-consent")) return;
