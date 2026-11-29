@@ -642,6 +642,13 @@
     }
     .subhero__act .btn{flex:1 1 240px}
     @media(min-width:1000px){.subhero__act .btn{flex:0 0 auto}}
+    /* Téléphone : le bouton passe sous le titre, avant le texte, pour rester
+       au-dessus de la bannière de témoins au premier écran (mesuré 2026-11-29). */
+    @media(max-width:560px){
+        .subhero .wrap{display:flex;flex-direction:column}
+        .subhero__lead,.subhero__cred{order:2}
+        .subhero__act{padding-bottom:var(--s3)}
+    }
 
     .prose h2{
         font-size:var(--t-h3);text-transform:uppercase;letter-spacing:-0.01em;
